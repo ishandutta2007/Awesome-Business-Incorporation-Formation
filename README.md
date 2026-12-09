@@ -12,7 +12,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Incorporation-Formation?style=social)](https://github.com/ishandutta2007/Awesome-Business-Incorporation-Formation/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Incorporation-Formation?style=social)](https://github.com/ishandutta2007/Awesome-Business-Incorporation-Formation/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Business-Incorporation-Formation?style=social)](https://github.com/ishandutta2007/Awesome-Business-Incorporation-Formation/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -150,9 +150,9 @@ Below is a detailed comparison of commercial SaaS platforms for company incorpor
 
 ### ⭐ Top Open-Source Repositories (Ranked by Stars)
 
-Below are leading open-source repositories for legal document automation, e-signing, KYB/corporate onboarding, smart legal contracts, and open cap-table standards—**sorted by GitHub star count (descending)**:
+Below are leading open-source repositories for legal document automation, e-signing, KYB/corporate onboarding, smart legal contracts, and open cap-table standards—**sorted by GitHub Stars_Count (descending)**:
 
-| Repository | Stars | Category | Description |
+| Repository | GitHub_Stars | Category | Description |
 |:---|:---|:---|:---|
 | **[documenso/documenso](https://github.com/documenso/documenso)** | [![GitHub Repo stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) | ✍️ **E-Signing & Agreements** | Open-source DocuSign alternative for signing incorporation docs, SAFEs, board consents, and founder agreements with self-hosting support. |
 | **[ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)** | [![GitHub Repo stars](https://img.shields.io/github/stars/ballerine-io/ballerine?style=social&color=white)](https://github.com/ballerine-io/ballerine/stargazers) | 🛡️ **KYB & Corporate Onboarding** | Open-source user & business verification (KYB/KYC) infrastructure for automating entity checks, UBO verification, and compliance workflows. |
@@ -183,7 +183,7 @@ If you find this curated directory helpful for your startup incorporation, legal
 
 ## 🤝 How to Contribute
 
-Contributions are welcome! Feel free to open a Pull Request to add new **SaaS formation platforms**, **open-source legal automation tools**, or **corporate compliance standards**—please keep pricing, free-tier limits, and star badges accurate.
+Contributions are welcome! Feel free to open a Pull Request to add new **SaaS formation platforms**, **open-source legal automation tools**, or **corporate compliance standards**—please keep pricing, free-tier limits, and Stars_Badges accurate.
 
 ---
 
