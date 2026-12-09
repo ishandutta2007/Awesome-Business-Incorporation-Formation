@@ -165,19 +165,19 @@ Below are leading open-source repositories for legal document automation, e-sign
 
 ## 📈 Star History
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Business-Incorporation-Formation&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Incorporation-Formation&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Incorporation-Formation&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Incorporation-Formation&type=Date" />
- </picture>
-</a>
+[![Star History Caart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Incorporation-Formation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-Incorporation-Formation&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated directory helpful for your startup incorporation, legal tech research, or open-source legal automation stack, please consider giving the repository a ⭐ star!
+Thank you for exploring **Awesome Business Incorporation & Formation**! 🙏
+
+If you find this curated directory helpful for your startup incorporation, legal tech research, or open-source legal automation stack, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with fellow founders, legal engineers, and builders
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
 ---
 
